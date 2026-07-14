@@ -1,0 +1,2 @@
+# serverzin
+server de mine
